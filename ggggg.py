@@ -24,6 +24,8 @@ while input("Для продолжения Enter, для выхода q: ") != "
         otvet = multiply(num1, num2)
     elif oper == "/":
         otvet = divide(num1, num2)
+    elif oper == "/":
+        otvet = poow(num1, num2)
     else:
         print("Что-то не то")
         continue
